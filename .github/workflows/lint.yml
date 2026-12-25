@@ -44,7 +44,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint Terraform Configuration
-        uses: craigsloggett/lint-terraform@30cbaf51f64671cba803b5ff3ecea8eb2eaf986c # v1.1.11
+        uses: craigsloggett/lint-terraform@19cb669bc153b351d7deec227bb71a5c0964580d # v1.1.12
 
   terraform-docs:
     name: Terraform Docs
