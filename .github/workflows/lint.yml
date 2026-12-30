@@ -24,7 +24,7 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint YAML Files
-        uses: craigsloggett/lint-yaml@9afb4c1f76857571456b53dfca88f58d7d9311f8 # v1.1.1
+        uses: craigsloggett/lint-yaml@6cd5f544a69c1d23123491deedb56e845a756307 # v1.2.0
 
   shellcheck:
     name: Shell
