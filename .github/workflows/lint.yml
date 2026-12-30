@@ -54,4 +54,4 @@ jobs:
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
 
       - name: Lint Terraform Module Documentation
-        uses: craigsloggett/lint-terraform-docs@4f6ee05f7f2d52ded43f7eba51554f57beef6bff # v1.0.24
+        uses: craigsloggett/lint-terraform-docs@aa84936e761f8780dfa1a2372f0f0422614c1cab # v1.0.25
